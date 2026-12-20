@@ -1,5 +1,8 @@
 # sz_rabbit_consumer
 
+> **Archived.** This example is for the Senzing® SDK v3. For v4, use [sz_rabbit_consumer-v4](https://github.com/brianmacy/sz_rabbit_consumer-v4), or [sz_queue_combined_consumer](https://github.com/brianmacy/sz_queue_combined_consumer) for load and redo in one process.
+
+
 # Overview
 Simple parallel JSON data processor using the Senzing API and is meant to provide developers with a simple starting point for a simple, scalable addRecord processor.
 
